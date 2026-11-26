@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-11-25 12:44:39",
+  "generated_at": "2026-11-26 09:12:35",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,103 +10,103 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "WTW",
-      "name": "윌리스 타워스 왓슨",
-      "sector": "Financials",
-      "score": 75.3,
+      "ticker": "VRTX",
+      "name": "버텍스 파마슈티컬",
+      "sector": "Health Care",
+      "score": 74.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 25.5
+      "rs_vs_spy": 19.6
     },
     {
       "rank": 2,
-      "ticker": "A",
-      "name": "애질런트 테크놀로지스",
-      "sector": "Health Care",
-      "score": 73.7,
+      "ticker": "WTW",
+      "name": "윌리스 타워스 왓슨",
+      "sector": "Financials",
+      "score": 74.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 28.6
+      "rs_vs_spy": 25.3
     },
     {
       "rank": 3,
-      "ticker": "DIS",
-      "name": "월트 디즈니",
-      "sector": "Communication Services",
-      "score": 73.1,
+      "ticker": "HIG",
+      "name": "하트포드 인슈어런스 그룹",
+      "sector": "Financials",
+      "score": 72.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 24.0
+      "rs_vs_spy": 9.5
     },
     {
       "rank": 4,
-      "ticker": "BRO",
-      "name": "브라운 & 브라운",
-      "sector": "Financials",
-      "score": 72.1,
+      "ticker": "DIS",
+      "name": "월트 디즈니",
+      "sector": "Communication Services",
+      "score": 71.8,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 26.2
+      "rs_vs_spy": 26.3
     },
     {
       "rank": 5,
-      "ticker": "EXPD",
-      "name": "익스페디터스 인터내셔널 오브 워싱턴",
-      "sector": "Industrials",
-      "score": 71.9,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 18.3
-    },
-    {
-      "rank": 6,
-      "ticker": "DRI",
-      "name": "다든 레스토랑",
-      "sector": "Consumer Discretionary",
-      "score": 71.6,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 24.9
-    },
-    {
-      "rank": 7,
-      "ticker": "LYV",
-      "name": "라이브 네이션 엔터테인먼트",
-      "sector": "Communication Services",
+      "ticker": "ZBH",
+      "name": "짐머 바이오멧 홀딩스",
+      "sector": "Health Care",
       "score": 71.5,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 14.4
+      "rs_vs_spy": 23.8
+    },
+    {
+      "rank": 6,
+      "ticker": "RMD",
+      "name": "레스메드",
+      "sector": "Health Care",
+      "score": 71.2,
+      "grade": "B",
+      "ai_view": "HOLD",
+      "rs_vs_spy": 19.0
+    },
+    {
+      "rank": 7,
+      "ticker": "A",
+      "name": "애질런트 테크놀로지스",
+      "sector": "Health Care",
+      "score": 70.1,
+      "grade": "B",
+      "ai_view": "HOLD",
+      "rs_vs_spy": 25.8
     },
     {
       "rank": 8,
-      "ticker": "MKC",
-      "name": "맥코믹 앤 컴퍼니 무의결권주",
-      "sector": "Consumer Staples",
-      "score": 68.7,
+      "ticker": "SHW",
+      "name": "셔윈-윌리엄즈",
+      "sector": "Materials",
+      "score": 69.0,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 7.1
+      "rs_vs_spy": 19.2
     },
     {
       "rank": 9,
-      "ticker": "REGN",
-      "name": "리제네론 파마슈티컬스",
-      "sector": "Health Care",
+      "ticker": "TGT",
+      "name": "타겟",
+      "sector": "Consumer Staples",
       "score": 68.5,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 45.4
+      "rs_vs_spy": 30.7
     },
     {
       "rank": 10,
-      "ticker": "DGX",
-      "name": "퀘스트 다이아그노스틱스",
+      "ticker": "REGN",
+      "name": "리제네론 파마슈티컬스",
       "sector": "Health Care",
       "score": 68.4,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 28.9
+      "rs_vs_spy": 41.7
     }
   ],
   "scorecard": {
