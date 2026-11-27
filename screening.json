@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-11-26 09:12:35",
+  "generated_at": "2026-11-27 09:13:59",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -30,6 +30,26 @@
     },
     {
       "rank": 3,
+      "ticker": "RMD",
+      "name": "레스메드",
+      "sector": "Health Care",
+      "score": 73.7,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 19.0
+    },
+    {
+      "rank": 4,
+      "ticker": "A",
+      "name": "애질런트 테크놀로지스",
+      "sector": "Health Care",
+      "score": 72.6,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 25.8
+    },
+    {
+      "rank": 5,
       "ticker": "HIG",
       "name": "하트포드 인슈어런스 그룹",
       "sector": "Financials",
@@ -39,7 +59,17 @@
       "rs_vs_spy": 9.5
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "ticker": "DLTR",
+      "name": "달러 트리",
+      "sector": "Consumer Staples",
+      "score": 71.9,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 32.9
+    },
+    {
+      "rank": 7,
       "ticker": "DIS",
       "name": "월트 디즈니",
       "sector": "Communication Services",
@@ -49,37 +79,27 @@
       "rs_vs_spy": 26.3
     },
     {
-      "rank": 5,
+      "rank": 8,
+      "ticker": "TGT",
+      "name": "타겟",
+      "sector": "Consumer Staples",
+      "score": 71.0,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 30.7
+    },
+    {
+      "rank": 9,
       "ticker": "ZBH",
       "name": "짐머 바이오멧 홀딩스",
       "sector": "Health Care",
-      "score": 71.5,
+      "score": 69.0,
       "grade": "B",
-      "ai_view": "BUY",
+      "ai_view": "HOLD",
       "rs_vs_spy": 23.8
     },
     {
-      "rank": 6,
-      "ticker": "RMD",
-      "name": "레스메드",
-      "sector": "Health Care",
-      "score": 71.2,
-      "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 19.0
-    },
-    {
-      "rank": 7,
-      "ticker": "A",
-      "name": "애질런트 테크놀로지스",
-      "sector": "Health Care",
-      "score": 70.1,
-      "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 25.8
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "ticker": "SHW",
       "name": "셔윈-윌리엄즈",
       "sector": "Materials",
@@ -87,26 +107,6 @@
       "grade": "B",
       "ai_view": "HOLD",
       "rs_vs_spy": 19.2
-    },
-    {
-      "rank": 9,
-      "ticker": "TGT",
-      "name": "타겟",
-      "sector": "Consumer Staples",
-      "score": 68.5,
-      "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 30.7
-    },
-    {
-      "rank": 10,
-      "ticker": "REGN",
-      "name": "리제네론 파마슈티컬스",
-      "sector": "Health Care",
-      "score": 68.4,
-      "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 41.7
     }
   ],
   "scorecard": {
