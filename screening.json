@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-11-27 09:13:59",
+  "generated_at": "2026-11-30 09:12:43",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,103 +10,103 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "VRTX",
-      "name": "버텍스 파마슈티컬",
+      "ticker": "REGN",
+      "name": "리제네론 파마슈티컬스",
       "sector": "Health Care",
-      "score": 74.4,
+      "score": 75.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 19.6
+      "rs_vs_spy": 43.5
     },
     {
       "rank": 2,
       "ticker": "WTW",
       "name": "윌리스 타워스 왓슨",
       "sector": "Financials",
-      "score": 74.0,
+      "score": 73.8,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 25.3
+      "rs_vs_spy": 27.6
     },
     {
       "rank": 3,
-      "ticker": "RMD",
-      "name": "레스메드",
-      "sector": "Health Care",
+      "ticker": "CDW",
+      "name": "CDW",
+      "sector": "Information Technology",
       "score": 73.7,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 19.0
+      "rs_vs_spy": 28.0
     },
     {
       "rank": 4,
-      "ticker": "A",
-      "name": "애질런트 테크놀로지스",
-      "sector": "Health Care",
-      "score": 72.6,
+      "ticker": "JKHY",
+      "name": "잭 헨리 & 어소시에이츠",
+      "sector": "Financials",
+      "score": 73.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 25.8
+      "rs_vs_spy": 30.8
     },
     {
       "rank": 5,
-      "ticker": "HIG",
-      "name": "하트포드 인슈어런스 그룹",
-      "sector": "Financials",
-      "score": 72.0,
+      "ticker": "MMM",
+      "name": "쓰리엠 (3M)",
+      "sector": "Industrials",
+      "score": 72.2,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 9.5
+      "rs_vs_spy": 21.4
     },
     {
       "rank": 6,
-      "ticker": "DLTR",
-      "name": "달러 트리",
+      "ticker": "DG",
+      "name": "달러 제너럴",
       "sector": "Consumer Staples",
-      "score": 71.9,
+      "score": 71.6,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 32.9
+      "rs_vs_spy": 21.9
     },
     {
       "rank": 7,
-      "ticker": "DIS",
-      "name": "월트 디즈니",
-      "sector": "Communication Services",
-      "score": 71.8,
+      "ticker": "HD",
+      "name": "홈디포",
+      "sector": "Consumer Discretionary",
+      "score": 69.1,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 26.3
+      "ai_view": "HOLD",
+      "rs_vs_spy": 18.2
     },
     {
       "rank": 8,
-      "ticker": "TGT",
-      "name": "타겟",
-      "sector": "Consumer Staples",
-      "score": 71.0,
+      "ticker": "DIS",
+      "name": "월트 디즈니",
+      "sector": "Communication Services",
+      "score": 69.0,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 30.7
+      "ai_view": "HOLD",
+      "rs_vs_spy": 26.1
     },
     {
       "rank": 9,
-      "ticker": "ZBH",
-      "name": "짐머 바이오멧 홀딩스",
-      "sector": "Health Care",
-      "score": 69.0,
+      "ticker": "NOC",
+      "name": "노스롭 그루만",
+      "sector": "Industrials",
+      "score": 68.9,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 23.8
+      "rs_vs_spy": 7.2
     },
     {
       "rank": 10,
-      "ticker": "SHW",
-      "name": "셔윈-윌리엄즈",
-      "sector": "Materials",
-      "score": 69.0,
+      "ticker": "HON",
+      "name": "허니웰 인터내셔널",
+      "sector": "Industrials",
+      "score": 68.9,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 19.2
+      "rs_vs_spy": 8.7
     }
   ],
   "scorecard": {
