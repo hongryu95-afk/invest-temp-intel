@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-01 09:13:03",
+  "generated_at": "2026-12-02 09:12:45",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,103 +10,103 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "WTW",
-      "name": "윌리스 타워스 왓슨",
-      "sector": "Financials",
-      "score": 73.9,
+      "ticker": "IR",
+      "name": "잉가솔랜드",
+      "sector": "Industrials",
+      "score": 72.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 24.1
+      "rs_vs_spy": 17.7
     },
     {
       "rank": 2,
-      "ticker": "CLX",
-      "name": "크로락스",
-      "sector": "Consumer Staples",
-      "score": 71.4,
+      "ticker": "WTW",
+      "name": "윌리스 타워스 왓슨",
+      "sector": "Financials",
+      "score": 71.6,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 21.7
+      "ai_view": "HOLD",
+      "rs_vs_spy": 19.8
     },
     {
       "rank": 3,
-      "ticker": "RMD",
-      "name": "레스메드",
-      "sector": "Health Care",
-      "score": 71.3,
+      "ticker": "APP",
+      "name": "앱러빈",
+      "sector": "Communication Services",
+      "score": 70.5,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 15.5
+      "ai_view": "HOLD",
+      "rs_vs_spy": 21.1
     },
     {
       "rank": 4,
       "ticker": "DIS",
       "name": "월트 디즈니",
       "sector": "Communication Services",
-      "score": 71.2,
+      "score": 69.8,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 26.5
+      "ai_view": "HOLD",
+      "rs_vs_spy": 27.7
     },
     {
       "rank": 5,
-      "ticker": "BRO",
-      "name": "브라운 & 브라운",
-      "sector": "Financials",
-      "score": 71.1,
+      "ticker": "REGN",
+      "name": "리제네론 파마슈티컬스",
+      "sector": "Health Care",
+      "score": 69.5,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 21.2
+      "ai_view": "HOLD",
+      "rs_vs_spy": 37.6
     },
     {
       "rank": 6,
-      "ticker": "TGT",
-      "name": "타겟",
-      "sector": "Consumer Staples",
-      "score": 71.0,
+      "ticker": "UPS",
+      "name": "UPS(유나이티드 파셀 서비스)",
+      "sector": "Industrials",
+      "score": 69.0,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 24.5
+      "ai_view": "HOLD",
+      "rs_vs_spy": 13.5
     },
     {
       "rank": 7,
-      "ticker": "MSI",
-      "name": "모토로라 솔루션스",
-      "sector": "Information Technology",
-      "score": 70.2,
+      "ticker": "A",
+      "name": "애질런트 테크놀로지스",
+      "sector": "Health Care",
+      "score": 68.8,
       "grade": "B",
       "ai_view": "HOLD",
       "rs_vs_spy": 25.6
     },
     {
       "rank": 8,
-      "ticker": "TSCO",
-      "name": "트랙터 서플라이",
-      "sector": "Consumer Discretionary",
-      "score": 68.4,
+      "ticker": "PSX",
+      "name": "필립스 66",
+      "sector": "Energy",
+      "score": 68.7,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 25.1
+      "rs_vs_spy": 18.0
     },
     {
       "rank": 9,
-      "ticker": "REGN",
-      "name": "리제네론 파마슈티컬스",
-      "sector": "Health Care",
-      "score": 68.3,
+      "ticker": "PYPL",
+      "name": "페이팔 홀딩스",
+      "sector": "Financials",
+      "score": 68.7,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 36.4
+      "rs_vs_spy": 26.6
     },
     {
       "rank": 10,
-      "ticker": "DRI",
-      "name": "다든 레스토랑",
-      "sector": "Consumer Discretionary",
-      "score": 68.3,
+      "ticker": "TGT",
+      "name": "타겟",
+      "sector": "Consumer Staples",
+      "score": 68.7,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 20.0
+      "rs_vs_spy": 21.4
     }
   ],
   "scorecard": {
