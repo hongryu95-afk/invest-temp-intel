@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-03 09:10:00",
+  "generated_at": "2026-12-04 09:12:37",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,18 +10,28 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "MA",
-      "name": "마스터카드",
-      "sector": "Financials",
-      "score": 74.6,
+      "ticker": "LMT",
+      "name": "록히드 마틴",
+      "sector": "Industrials",
+      "score": 73.9,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 26.5
+      "rs_vs_spy": 15.9
     },
     {
       "rank": 2,
-      "ticker": "NDAQ",
-      "name": "나스닥",
+      "ticker": "MA",
+      "name": "마스터카드",
+      "sector": "Financials",
+      "score": 73.7,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 24.9
+    },
+    {
+      "rank": 3,
+      "ticker": "V",
+      "name": "비자",
       "sector": "Financials",
       "score": 73.7,
       "grade": "B",
@@ -29,84 +39,74 @@
       "rs_vs_spy": 23.4
     },
     {
-      "rank": 3,
+      "rank": 4,
       "ticker": "WTW",
       "name": "윌리스 타워스 왓슨",
       "sector": "Financials",
-      "score": 73.2,
+      "score": 73.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 23.8
-    },
-    {
-      "rank": 4,
-      "ticker": "ABNB",
-      "name": "에어비앤비",
-      "sector": "Consumer Discretionary",
-      "score": 73.2,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 25.3
+      "rs_vs_spy": 24.0
     },
     {
       "rank": 5,
-      "ticker": "V",
-      "name": "비자",
-      "sector": "Financials",
-      "score": 72.1,
+      "ticker": "DIS",
+      "name": "월트 디즈니",
+      "sector": "Communication Services",
+      "score": 72.9,
       "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 25.2
+      "ai_view": "BUY",
+      "rs_vs_spy": 26.2
     },
     {
       "rank": 6,
-      "ticker": "CME",
-      "name": "CME 그룹",
-      "sector": "Financials",
-      "score": 72.0,
+      "ticker": "IR",
+      "name": "잉가솔랜드",
+      "sector": "Industrials",
+      "score": 72.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 19.4
+      "rs_vs_spy": 18.4
     },
     {
       "rank": 7,
-      "ticker": "APP",
-      "name": "앱러빈",
-      "sector": "Communication Services",
-      "score": 71.8,
+      "ticker": "RCL",
+      "name": "로얄 캐리비안 크루즈",
+      "sector": "Consumer Discretionary",
+      "score": 72.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 20.2
+      "rs_vs_spy": 17.1
     },
     {
       "rank": 8,
-      "ticker": "LMT",
-      "name": "록히드 마틴",
-      "sector": "Industrials",
-      "score": 71.2,
+      "ticker": "CDW",
+      "name": "CDW",
+      "sector": "Information Technology",
+      "score": 71.7,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 10.3
+      "rs_vs_spy": 30.5
     },
     {
       "rank": 9,
-      "ticker": "A",
-      "name": "애질런트 테크놀로지스",
-      "sector": "Health Care",
-      "score": 71.1,
+      "ticker": "ABNB",
+      "name": "에어비앤비",
+      "sector": "Consumer Discretionary",
+      "score": 71.7,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 30.9
+      "rs_vs_spy": 23.2
     },
     {
       "rank": 10,
-      "ticker": "ICE",
-      "name": "인터컨티넨털 익스체인지",
+      "ticker": "NDAQ",
+      "name": "나스닥",
       "sector": "Financials",
-      "score": 70.4,
+      "score": 71.4,
       "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 21.6
+      "ai_view": "BUY",
+      "rs_vs_spy": 20.4
     }
   ],
   "scorecard": {
