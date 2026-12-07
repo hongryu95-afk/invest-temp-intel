@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-04 09:12:37",
+  "generated_at": "2026-12-07 09:11:33",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -13,100 +13,100 @@
       "ticker": "LMT",
       "name": "록히드 마틴",
       "sector": "Industrials",
-      "score": 73.9,
+      "score": 75.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 15.9
+      "rs_vs_spy": 20.2
     },
     {
       "rank": 2,
-      "ticker": "MA",
-      "name": "마스터카드",
-      "sector": "Financials",
-      "score": 73.7,
+      "ticker": "REGN",
+      "name": "리제네론 파마슈티컬스",
+      "sector": "Health Care",
+      "score": 74.6,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 24.9
+      "rs_vs_spy": 46.9
     },
     {
       "rank": 3,
-      "ticker": "V",
-      "name": "비자",
-      "sector": "Financials",
-      "score": 73.7,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 23.4
-    },
-    {
-      "rank": 4,
-      "ticker": "WTW",
-      "name": "윌리스 타워스 왓슨",
-      "sector": "Financials",
-      "score": 73.4,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 24.0
-    },
-    {
-      "rank": 5,
-      "ticker": "DIS",
-      "name": "월트 디즈니",
-      "sector": "Communication Services",
-      "score": 72.9,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 26.2
-    },
-    {
-      "rank": 6,
       "ticker": "IR",
       "name": "잉가솔랜드",
       "sector": "Industrials",
-      "score": 72.4,
+      "score": 73.9,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 18.4
+      "rs_vs_spy": 17.6
+    },
+    {
+      "rank": 4,
+      "ticker": "MA",
+      "name": "마스터카드",
+      "sector": "Financials",
+      "score": 73.8,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 26.9
+    },
+    {
+      "rank": 5,
+      "ticker": "GEN",
+      "name": "젠 디지털",
+      "sector": "Information Technology",
+      "score": 73.8,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 23.0
+    },
+    {
+      "rank": 6,
+      "ticker": "WTW",
+      "name": "윌리스 타워스 왓슨",
+      "sector": "Financials",
+      "score": 73.6,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 27.3
     },
     {
       "rank": 7,
-      "ticker": "RCL",
-      "name": "로얄 캐리비안 크루즈",
-      "sector": "Consumer Discretionary",
-      "score": 72.0,
+      "ticker": "COR",
+      "name": "센코라",
+      "sector": "Health Care",
+      "score": 73.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 17.1
+      "rs_vs_spy": 21.5
     },
     {
       "rank": 8,
-      "ticker": "CDW",
-      "name": "CDW",
-      "sector": "Information Technology",
-      "score": 71.7,
+      "ticker": "LDOS",
+      "name": "레이도스 홀딩스",
+      "sector": "Industrials",
+      "score": 73.2,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 30.5
+      "rs_vs_spy": 17.7
     },
     {
       "rank": 9,
-      "ticker": "ABNB",
-      "name": "에어비앤비",
-      "sector": "Consumer Discretionary",
-      "score": 71.7,
+      "ticker": "FOXA",
+      "name": "폭스 Class A",
+      "sector": "Communication Services",
+      "score": 73.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 23.2
+      "rs_vs_spy": 17.1
     },
     {
       "rank": 10,
       "ticker": "NDAQ",
       "name": "나스닥",
       "sector": "Financials",
-      "score": 71.4,
+      "score": 73.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 20.4
+      "rs_vs_spy": 21.6
     }
   ],
   "scorecard": {
