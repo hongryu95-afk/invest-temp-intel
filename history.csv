@@ -59,3 +59,4 @@ date,asof,spy_direction,spy_probability,spy_predicted_return,qqq_direction,qqq_p
 2026-12-09,2026-12-08,bearish,0.431,-0.66,bearish,0.478,-1.262,0.5295
 2026-12-10,2026-12-09,bearish,0.458,-0.399,bearish,0.421,-0.659,0.5295
 2026-12-11,2026-12-10,bullish,0.757,1.607,bullish,0.789,3.557,0.5295
+2026-12-12,2026-12-11,bullish,0.857,1.965,bullish,0.864,3.383,0.5295
