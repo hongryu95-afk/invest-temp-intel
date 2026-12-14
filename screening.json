@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-11 09:10:02",
+  "generated_at": "2026-12-14 09:10:06",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -13,100 +13,100 @@
       "ticker": "FOXA",
       "name": "폭스 Class A",
       "sector": "Communication Services",
-      "score": 75.2,
+      "score": 76.1,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 31.0
+      "rs_vs_spy": 31.9
     },
     {
       "rank": 2,
-      "ticker": "ICE",
-      "name": "인터컨티넨털 익스체인지",
-      "sector": "Financials",
-      "score": 74.3,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 30.5
-    },
-    {
-      "rank": 3,
-      "ticker": "GD",
-      "name": "제너럴 다이내믹스",
-      "sector": "Industrials",
-      "score": 73.9,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 13.6
-    },
-    {
-      "rank": 4,
-      "ticker": "LMT",
-      "name": "록히드 마틴",
-      "sector": "Industrials",
-      "score": 73.7,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 24.6
-    },
-    {
-      "rank": 5,
       "ticker": "REGN",
       "name": "리제네론 파마슈티컬스",
       "sector": "Health Care",
-      "score": 73.4,
+      "score": 73.5,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 52.5
+      "rs_vs_spy": 51.3
     },
     {
-      "rank": 6,
-      "ticker": "FOX",
-      "name": "폭스 Class B",
-      "sector": "Communication Services",
-      "score": 73.2,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 30.1
-    },
-    {
-      "rank": 7,
-      "ticker": "ABNB",
-      "name": "에어비앤비",
+      "rank": 3,
+      "ticker": "CVNA",
+      "name": "카바나",
       "sector": "Consumer Discretionary",
       "score": 73.2,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 25.5
+      "rs_vs_spy": 23.0
+    },
+    {
+      "rank": 4,
+      "ticker": "CCL",
+      "name": "카니발",
+      "sector": "Consumer Discretionary",
+      "score": 72.8,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 17.3
+    },
+    {
+      "rank": 5,
+      "ticker": "HAS",
+      "name": "해즈브로",
+      "sector": "Consumer Discretionary",
+      "score": 72.7,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 38.1
+    },
+    {
+      "rank": 6,
+      "ticker": "RTX",
+      "name": "RTX",
+      "sector": "Industrials",
+      "score": 72.6,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 13.9
+    },
+    {
+      "rank": 7,
+      "ticker": "LYV",
+      "name": "라이브 네이션 엔터테인먼트",
+      "sector": "Communication Services",
+      "score": 72.5,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 20.1
     },
     {
       "rank": 8,
-      "ticker": "NOC",
-      "name": "노스롭 그루만",
-      "sector": "Industrials",
-      "score": 72.9,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 16.6
-    },
-    {
-      "rank": 9,
       "ticker": "LDOS",
       "name": "레이도스 홀딩스",
       "sector": "Industrials",
-      "score": 71.9,
+      "score": 72.0,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 29.3
+      "rs_vs_spy": 26.3
+    },
+    {
+      "rank": 9,
+      "ticker": "LMT",
+      "name": "록히드 마틴",
+      "sector": "Industrials",
+      "score": 71.4,
+      "grade": "B",
+      "ai_view": "HOLD",
+      "rs_vs_spy": 21.2
     },
     {
       "rank": 10,
-      "ticker": "V",
-      "name": "비자",
-      "sector": "Financials",
-      "score": 70.4,
+      "ticker": "FOX",
+      "name": "폭스 Class B",
+      "sector": "Communication Services",
+      "score": 70.9,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 27.3
+      "rs_vs_spy": 30.6
     }
   ],
   "scorecard": {
