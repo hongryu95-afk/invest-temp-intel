@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-16 09:10:23",
+  "generated_at": "2026-12-17 09:10:14",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,53 +10,53 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "HAS",
-      "name": "해즈브로",
+      "ticker": "CVNA",
+      "name": "카바나",
       "sector": "Consumer Discretionary",
-      "score": 73.7,
+      "score": 73.9,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 36.3
+      "rs_vs_spy": 24.4
     },
     {
       "rank": 2,
-      "ticker": "FOXA",
-      "name": "폭스 Class A",
-      "sector": "Communication Services",
-      "score": 73.2,
+      "ticker": "HAS",
+      "name": "해즈브로",
+      "sector": "Consumer Discretionary",
+      "score": 73.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 31.4
+      "rs_vs_spy": 37.1
     },
     {
       "rank": 3,
-      "ticker": "IBM",
-      "name": "IBM",
-      "sector": "Information Technology",
-      "score": 72.8,
+      "ticker": "FOXA",
+      "name": "폭스 Class A",
+      "sector": "Communication Services",
+      "score": 73.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 16.3
+      "rs_vs_spy": 28.3
     },
     {
       "rank": 4,
-      "ticker": "LDOS",
-      "name": "레이도스 홀딩스",
-      "sector": "Industrials",
-      "score": 72.5,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 27.6
-    },
-    {
-      "rank": 5,
-      "ticker": "LYV",
-      "name": "라이브 네이션 엔터테인먼트",
-      "sector": "Communication Services",
+      "ticker": "CSCO",
+      "name": "시스코 시스템즈",
+      "sector": "Information Technology",
       "score": 72.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 18.9
+      "rs_vs_spy": 18.6
+    },
+    {
+      "rank": 5,
+      "ticker": "ANET",
+      "name": "아리스타 네트웍스",
+      "sector": "Information Technology",
+      "score": 72.1,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 22.6
     },
     {
       "rank": 6,
@@ -66,7 +66,7 @@
       "score": 72.0,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 30.3
+      "rs_vs_spy": 26.4
     },
     {
       "rank": 7,
@@ -76,37 +76,37 @@
       "score": 71.8,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 32.8
+      "rs_vs_spy": 32.0
     },
     {
       "rank": 8,
-      "ticker": "CVNA",
-      "name": "카바나",
-      "sector": "Consumer Discretionary",
-      "score": 71.0,
+      "ticker": "AMT",
+      "name": "아메리칸 타워",
+      "sector": "Real Estate",
+      "score": 71.7,
       "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 21.0
+      "ai_view": "BUY",
+      "rs_vs_spy": 17.6
     },
     {
       "rank": 9,
-      "ticker": "CPRT",
-      "name": "코파트",
-      "sector": "Industrials",
-      "score": 68.6,
+      "ticker": "LYV",
+      "name": "라이브 네이션 엔터테인먼트",
+      "sector": "Communication Services",
+      "score": 71.3,
       "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 16.5
+      "ai_view": "BUY",
+      "rs_vs_spy": 15.6
     },
     {
       "rank": 10,
-      "ticker": "TKO",
-      "name": "TKO 그룹 홀딩스",
+      "ticker": "APP",
+      "name": "앱러빈",
       "sector": "Communication Services",
-      "score": 68.3,
+      "score": 71.1,
       "grade": "B",
       "ai_view": "HOLD",
-      "rs_vs_spy": 20.0
+      "rs_vs_spy": 16.5
     }
   ],
   "scorecard": {
