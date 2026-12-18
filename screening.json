@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-17 09:10:14",
+  "generated_at": "2026-12-18 09:11:02",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -13,100 +13,100 @@
       "ticker": "CVNA",
       "name": "카바나",
       "sector": "Consumer Discretionary",
-      "score": 73.9,
+      "score": 73.7,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 24.4
+      "rs_vs_spy": 22.1
     },
     {
       "rank": 2,
-      "ticker": "HAS",
-      "name": "해즈브로",
-      "sector": "Consumer Discretionary",
+      "ticker": "DG",
+      "name": "달러 제너럴",
+      "sector": "Consumer Staples",
       "score": 73.4,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 37.1
+      "rs_vs_spy": 20.0
     },
     {
       "rank": 3,
-      "ticker": "FOXA",
-      "name": "폭스 Class A",
-      "sector": "Communication Services",
-      "score": 73.3,
+      "ticker": "TMO",
+      "name": "써모 피셔 사이언티픽",
+      "sector": "Health Care",
+      "score": 73.2,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 28.3
+      "rs_vs_spy": 26.7
     },
     {
       "rank": 4,
-      "ticker": "CSCO",
-      "name": "시스코 시스템즈",
-      "sector": "Information Technology",
-      "score": 72.3,
+      "ticker": "LDOS",
+      "name": "레이도스 홀딩스",
+      "sector": "Industrials",
+      "score": 72.8,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 18.6
+      "rs_vs_spy": 25.1
     },
     {
       "rank": 5,
-      "ticker": "ANET",
-      "name": "아리스타 네트웍스",
-      "sector": "Information Technology",
-      "score": 72.1,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 22.6
-    },
-    {
-      "rank": 6,
-      "ticker": "FOX",
-      "name": "폭스 Class B",
-      "sector": "Communication Services",
-      "score": 72.0,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 26.4
-    },
-    {
-      "rank": 7,
-      "ticker": "BR",
-      "name": "브로드리지 파이낸셜 솔루션스",
-      "sector": "Industrials",
-      "score": 71.8,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 32.0
-    },
-    {
-      "rank": 8,
-      "ticker": "AMT",
-      "name": "아메리칸 타워",
-      "sector": "Real Estate",
-      "score": 71.7,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 17.6
-    },
-    {
-      "rank": 9,
-      "ticker": "LYV",
-      "name": "라이브 네이션 엔터테인먼트",
-      "sector": "Communication Services",
-      "score": 71.3,
-      "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 15.6
-    },
-    {
-      "rank": 10,
       "ticker": "APP",
       "name": "앱러빈",
       "sector": "Communication Services",
-      "score": 71.1,
+      "score": 72.4,
       "grade": "B",
-      "ai_view": "HOLD",
-      "rs_vs_spy": 16.5
+      "ai_view": "BUY",
+      "rs_vs_spy": 14.5
+    },
+    {
+      "rank": 6,
+      "ticker": "ANET",
+      "name": "아리스타 네트웍스",
+      "sector": "Information Technology",
+      "score": 72.0,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 25.5
+    },
+    {
+      "rank": 7,
+      "ticker": "AMT",
+      "name": "아메리칸 타워",
+      "sector": "Real Estate",
+      "score": 71.9,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 18.4
+    },
+    {
+      "rank": 8,
+      "ticker": "FOXA",
+      "name": "폭스 Class A",
+      "sector": "Communication Services",
+      "score": 71.8,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 24.8
+    },
+    {
+      "rank": 9,
+      "ticker": "BR",
+      "name": "브로드리지 파이낸셜 솔루션스",
+      "sector": "Industrials",
+      "score": 71.7,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 30.9
+    },
+    {
+      "rank": 10,
+      "ticker": "MPWR",
+      "name": "모놀리식 파워 시스템즈",
+      "sector": "Information Technology",
+      "score": 71.6,
+      "grade": "B",
+      "ai_view": "BUY",
+      "rs_vs_spy": 20.0
     }
   ],
   "scorecard": {
