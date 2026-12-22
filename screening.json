@@ -1,6 +1,6 @@
 {
   "source": "us-stock 로컬 파이프라인",
-  "generated_at": "2026-12-21 09:10:05",
+  "generated_at": "2026-12-22 09:11:09",
   "universe": 503,
   "candidates": 20,
   "rs_missing": 0,
@@ -10,103 +10,103 @@
   "picks": [
     {
       "rank": 1,
-      "ticker": "CVNA",
-      "name": "카바나",
-      "sector": "Consumer Discretionary",
-      "score": 74.8,
+      "ticker": "FOXA",
+      "name": "폭스 Class A",
+      "sector": "Communication Services",
+      "score": 75.8,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 23.3
+      "rs_vs_spy": 24.4
     },
     {
       "rank": 2,
-      "ticker": "CCL",
-      "name": "카니발",
+      "ticker": "CVNA",
+      "name": "카바나",
       "sector": "Consumer Discretionary",
-      "score": 74.1,
+      "score": 74.7,
       "grade": "B",
       "ai_view": "BUY",
       "rs_vs_spy": 23.3
     },
     {
       "rank": 3,
-      "ticker": "PSX",
-      "name": "필립스 66",
-      "sector": "Energy",
-      "score": 73.1,
+      "ticker": "CCL",
+      "name": "카니발",
+      "sector": "Consumer Discretionary",
+      "score": 72.7,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 25.1
+      "rs_vs_spy": 21.4
     },
     {
       "rank": 4,
-      "ticker": "VZ",
-      "name": "버라이존",
-      "sector": "Communication Services",
-      "score": 73.0,
+      "ticker": "PSX",
+      "name": "필립스 66",
+      "sector": "Energy",
+      "score": 72.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 17.4
+      "rs_vs_spy": 22.9
     },
     {
       "rank": 5,
-      "ticker": "LDOS",
-      "name": "레이도스 홀딩스",
-      "sector": "Industrials",
-      "score": 72.4,
+      "ticker": "TKO",
+      "name": "TKO 그룹 홀딩스",
+      "sector": "Communication Services",
+      "score": 72.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 26.3
+      "rs_vs_spy": 16.9
     },
     {
       "rank": 6,
-      "ticker": "A",
-      "name": "애질런트 테크놀로지스",
-      "sector": "Health Care",
-      "score": 72.2,
+      "ticker": "LDOS",
+      "name": "레이도스 홀딩스",
+      "sector": "Industrials",
+      "score": 72.3,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 24.8
+      "rs_vs_spy": 25.7
     },
     {
       "rank": 7,
-      "ticker": "VLO",
-      "name": "발레로 에너지",
-      "sector": "Energy",
-      "score": 72.1,
+      "ticker": "CPRT",
+      "name": "코파트",
+      "sector": "Industrials",
+      "score": 71.9,
       "grade": "B",
       "ai_view": "BUY",
-      "rs_vs_spy": 20.5
+      "rs_vs_spy": 16.8
     },
     {
       "rank": 8,
-      "ticker": "AMT",
-      "name": "아메리칸 타워",
-      "sector": "Real Estate",
-      "score": 72.0,
+      "ticker": "META",
+      "name": "메타",
+      "sector": "Communication Services",
+      "score": 70.7,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 21.2
+      "ai_view": "HOLD",
+      "rs_vs_spy": 14.5
     },
     {
       "rank": 9,
-      "ticker": "BR",
-      "name": "브로드리지 파이낸셜 솔루션스",
-      "sector": "Industrials",
-      "score": 71.8,
+      "ticker": "VZ",
+      "name": "버라이존",
+      "sector": "Communication Services",
+      "score": 70.3,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 29.5
+      "ai_view": "HOLD",
+      "rs_vs_spy": 16.6
     },
     {
       "rank": 10,
-      "ticker": "ANET",
-      "name": "아리스타 네트웍스",
-      "sector": "Information Technology",
-      "score": 71.8,
+      "ticker": "TRGP",
+      "name": "타르가 리소스",
+      "sector": "Energy",
+      "score": 69.7,
       "grade": "B",
-      "ai_view": "BUY",
-      "rs_vs_spy": 25.5
+      "ai_view": "HOLD",
+      "rs_vs_spy": 16.8
     }
   ],
   "scorecard": {
